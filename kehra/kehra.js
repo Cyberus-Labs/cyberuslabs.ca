@@ -70,7 +70,25 @@
     lightbox.close();
   };
 
+  // Expand icon: two arrows pointing out to the NE and SW corners.
+  const iconSvg =
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" ' +
+    'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
+    '<polyline points="14 4 20 4 20 10"/><line x1="20" y1="4" x2="13.5" y2="10.5"/>' +
+    '<polyline points="10 20 4 20 4 14"/><line x1="4" y1="20" x2="10.5" y2="13.5"/></svg>';
+
   images.forEach((img) => {
+    // Wrap each screenshot so the icon can sit in its corner.
+    const wrap = document.createElement("span");
+    wrap.className = "zoom-wrap";
+    img.parentNode.insertBefore(wrap, img);
+    wrap.appendChild(img);
+    const icon = document.createElement("span");
+    icon.className = "zoom-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.innerHTML = iconSvg;
+    wrap.appendChild(icon);
+
     img.tabIndex = 0;
     img.setAttribute("role", "button");
     img.setAttribute("aria-label", `Enlarge screenshot: ${img.alt}`);

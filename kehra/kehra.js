@@ -44,3 +44,51 @@
   window.addEventListener("resize", requestUpdate);
   reduceMotion.addEventListener("change", requestUpdate);
 })();
+
+// Click-to-enlarge: any img[data-zoom] opens full size in the lightbox dialog.
+(() => {
+  const lightbox = document.querySelector("[data-lightbox]");
+  const lightboxImg = document.querySelector("[data-lightbox-img]");
+  const closeButton = document.querySelector("[data-lightbox-close]");
+  const images = Array.from(document.querySelectorAll("img[data-zoom]"));
+
+  if (!lightbox || !lightboxImg || typeof lightbox.showModal !== "function") {
+    return;
+  }
+
+  let lastFocused = null;
+
+  const open = (img) => {
+    lastFocused = img;
+    lightboxImg.src = img.currentSrc || img.src;
+    lightboxImg.alt = img.alt;
+    lightbox.showModal();
+    closeButton.focus();
+  };
+
+  const close = () => {
+    lightbox.close();
+  };
+
+  images.forEach((img) => {
+    img.tabIndex = 0;
+    img.setAttribute("role", "button");
+    img.setAttribute("aria-label", `Enlarge screenshot: ${img.alt}`);
+    img.addEventListener("click", () => open(img));
+    img.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        open(img);
+      }
+    });
+  });
+
+  // Clicking anywhere (image, backdrop or close button) closes it; Escape is handled by <dialog>.
+  lightbox.addEventListener("click", close);
+  lightbox.addEventListener("close", () => {
+    lightboxImg.src = "";
+    if (lastFocused) {
+      lastFocused.focus({ preventScroll: true });
+    }
+  });
+})();

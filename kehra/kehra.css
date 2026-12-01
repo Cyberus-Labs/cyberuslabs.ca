@@ -6,8 +6,7 @@
   grid-template-columns: minmax(0, 1fr) minmax(300px, 580px);
   gap: clamp(36px, 7vw, 90px);
   align-items: center;
-  min-height: min(78vh, 760px);
-  padding-bottom: clamp(56px, 8vw, 96px);
+  padding-bottom: clamp(28px, 4vw, 48px);
 }
 
 .kehra-hero-copy h1 {
@@ -92,7 +91,7 @@
 .kehra-features {
   display: grid;
   gap: clamp(36px, 6vw, 72px);
-  padding: clamp(40px, 6vw, 72px) 0 clamp(60px, 8vw, 100px);
+  padding: clamp(24px, 3vw, 36px) 0 clamp(60px, 8vw, 100px);
   border-top: 1px solid rgba(229, 231, 235, 0.07);
   scroll-margin-top: 90px;
 }
@@ -310,7 +309,6 @@
 @media (max-width: 900px) {
   .kehra-hero {
     grid-template-columns: 1fr;
-    min-height: 0;
   }
 
   .kehra-capture {

@@ -1,11 +1,13 @@
 // Kehra "Email us" intake form.
 //
-// GitHub Pages can't send email itself. Two modes:
-//  1. FORM_ENDPOINT set (e.g. a Formspree or Web3Forms URL): the form posts there and
-//     the message arrives in the Cyberus Labs inbox. Visitors never leave the page.
-//  2. FORM_ENDPOINT empty (current): the form opens the visitor's email app with a
-//     message to CONTACT_EMAIL, already filled in from their answers.
-const FORM_ENDPOINT = "";
+// Messages are sent through Web3Forms (web3forms.com) and arrive in the inbox that
+// the access key was registered with. The access key is public by design: it can
+// only send to that inbox, so it is safe to keep in the page.
+//
+// If FORM_ENDPOINT is ever cleared, the form falls back to opening the visitor's
+// email app with a message to CONTACT_EMAIL, already filled in from their answers.
+const FORM_ENDPOINT = "https://api.web3forms.com/submit";
+const WEB3FORMS_ACCESS_KEY = "030ba668-3347-4bc2-bee0-abcb9fdaf653";
 const CONTACT_EMAIL = "contact@cyberuslabs.ca";
 
 {
@@ -105,11 +107,17 @@ const CONTACT_EMAIL = "contact@cyberuslabs.ca";
       const response = await fetch(FORM_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ ...entry, _subject: `Kehra: ${entry.reason || "Enquiry"}` }),
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `Kehra: ${entry.reason || "Enquiry"} (${entry.company || entry.name})`,
+          from_name: "Kehra website",
+          ...entry,
+        }),
       });
 
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status}`);
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || result.success === false) {
+        throw new Error(result.message || `HTTP ${response.status}`);
       }
 
       form.reset();

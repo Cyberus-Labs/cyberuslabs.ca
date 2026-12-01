@@ -13,7 +13,7 @@
 .pricing-intro h1 {
   margin: 12px 0 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(2rem, 4.6vw, 3.4rem);
   font-weight: 900;
   line-height: 1.04;
@@ -73,7 +73,7 @@
 .plan h2 {
   margin: 0;
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 1.15rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -92,9 +92,11 @@
 
 .plan-amount {
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  /* Inter rather than Audiowide: Audiowide's stylised digits make prices hard to read */
+  font-family: Inter, sans-serif;
   font-size: clamp(2.8rem, 4.6vw, 3.8rem);
-  font-weight: 900;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   line-height: 1;
 }
 

@@ -33,7 +33,7 @@
 .contact-intro h1 {
   margin: 10px 0 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(2.4rem, 5.4vw, 4.2rem);
   font-weight: 900;
   line-height: 0.98;

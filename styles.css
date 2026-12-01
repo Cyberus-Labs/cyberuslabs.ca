@@ -1,3 +1,8 @@
+/* Audiowide has a single weight; stop browsers faking bold versions of it. */
+html {
+  font-synthesis-weight: none;
+}
+
 :root {
   --bg: #0d0f13;
   --surface: #1a1d22;
@@ -95,7 +100,7 @@ h3,
 .status-badge,
 .capability-icon,
 .about-stats span {
-  font-family: Orbitron, Inter, ui-sans-serif, system-ui, sans-serif;
+  font-family: Audiowide, Inter, ui-sans-serif, system-ui, sans-serif;
 }
 
 .brand {
@@ -265,7 +270,7 @@ h3 {
   max-width: 620px;
   margin-bottom: 16px;
   color: var(--white);
-  font-family: Orbitron, Inter, ui-sans-serif, system-ui, sans-serif;
+  font-family: Audiowide, Inter, ui-sans-serif, system-ui, sans-serif;
   font-size: clamp(1.45rem, 3.3vw, 2.45rem);
   font-weight: 800;
   line-height: 1.05;
@@ -1050,7 +1055,7 @@ h3 {
   padding: 7px 10px;
   color: var(--accent-soft);
   background: rgba(10, 102, 255, 0.08);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -1113,7 +1118,7 @@ h3 {
 .case-metric strong {
   display: block;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(2rem, 5vw, 3.1rem);
   line-height: 0.95;
 }
@@ -1289,7 +1294,7 @@ h3 {
   display: block;
   margin-bottom: 2px;
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -1362,7 +1367,7 @@ h3 {
 .case-study-placeholder strong {
   max-width: 420px;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(1.2rem, 2.5vw, 2rem);
   line-height: 1.18;
   text-transform: uppercase;
@@ -1378,7 +1383,7 @@ h3 {
 
 .case-study-media-label {
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.14em;
@@ -1433,7 +1438,7 @@ h3 {
   display: block;
   margin-bottom: 18px;
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.78rem;
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -1496,7 +1501,7 @@ h3 {
   display: block;
   margin-bottom: 8px;
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.72rem;
   font-weight: 900;
   letter-spacing: 0.14em;
@@ -1506,7 +1511,7 @@ h3 {
 .case-callout strong {
   display: block;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(1.7rem, 4vw, 3rem);
   line-height: 1;
 }
@@ -1523,7 +1528,7 @@ h3 {
   max-width: 100%;
   overflow-wrap: anywhere;
   color: var(--white);
-  font-family: Orbitron, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: Audiowide, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: clamp(1rem, 2.2vw, 1.35rem);
 }
 
@@ -1600,7 +1605,7 @@ h3 {
   place-items: center;
   border: 1px solid rgba(229, 231, 235, 0.15);
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-weight: 900;
   letter-spacing: 0.08em;
   text-transform: uppercase;

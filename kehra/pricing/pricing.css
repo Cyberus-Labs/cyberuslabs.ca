@@ -1,0 +1,169 @@
+/* Kehra pricing page. Builds on ../../coming-soon.css tokens. */
+
+.pricing-main {
+  padding-bottom: clamp(56px, 8vw, 100px);
+}
+
+.pricing-intro {
+  max-width: 760px;
+  margin: 0 auto clamp(40px, 6vw, 64px);
+  text-align: center;
+}
+
+.pricing-intro h1 {
+  margin: 12px 0 0;
+  color: var(--white);
+  font-family: Orbitron, Inter, sans-serif;
+  font-size: clamp(2rem, 4.6vw, 3.4rem);
+  font-weight: 900;
+  line-height: 1.04;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.pricing-lead {
+  margin: 20px auto 0;
+  max-width: 620px;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+}
+
+/* ---------- Plan cards ---------- */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: stretch;
+}
+
+.plan {
+  /* Share row heights across cards so headers, features and buttons line up */
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  gap: 0;
+  border: 1px solid var(--line);
+  padding: clamp(24px, 3vw, 36px);
+  background: rgba(26, 29, 34, 0.75);
+}
+
+.plan-featured {
+  border-color: rgba(90, 156, 255, 0.6);
+  background:
+    linear-gradient(160deg, rgba(10, 102, 255, 0.2), transparent 55%),
+    rgba(26, 29, 34, 0.85);
+  box-shadow: 0 30px 90px rgba(10, 102, 255, 0.22);
+}
+
+.plan-head {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.plan h2 {
+  margin: 0;
+  color: var(--accent-soft);
+  font-family: Orbitron, Inter, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 16px 0 0;
+  white-space: nowrap;
+}
+
+.plan-amount {
+  color: var(--white);
+  font-family: Orbitron, Inter, sans-serif;
+  font-size: clamp(2.8rem, 4.6vw, 3.8rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.plan-unit {
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.plan-bundle {
+  margin: 12px 0 0;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.plan-features {
+  display: grid;
+  gap: 14px;
+  margin: 24px 0 32px;
+  padding: 0;
+  list-style: none;
+  align-content: start;
+}
+
+.plan-features li {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.plan-features li::before {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  font-size: 0.8rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.plan-features .is-yes::before {
+  content: "\2713"; /* check mark */
+  color: var(--white);
+  background: var(--accent);
+}
+
+.plan-features .is-no {
+  color: var(--muted);
+}
+
+.plan-features .is-no::before {
+  content: "\2715"; /* cross */
+  border: 1px solid rgba(229, 231, 235, 0.25);
+  color: var(--muted);
+}
+
+.plan-cta {
+  align-self: end;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+}
+
+.pricing-footnote {
+  margin: clamp(32px, 5vw, 48px) 0 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.pricing-footnote a {
+  color: var(--accent-soft);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}

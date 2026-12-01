@@ -131,6 +131,15 @@ const CONTACT_EMAIL = "contact@cyberuslabs.ca";
   };
 
   if (form) {
+    // Arriving from the pricing page (?plan=Pro etc.): set the topic and start the message.
+    const plan = new URLSearchParams(window.location.search).get("plan");
+    if (["Free", "Pro", "Enterprise"].includes(plan)) {
+      form.elements.reason.value = "Pricing and seats";
+      if (!form.elements.message.value) {
+        form.elements.message.value = `I'm interested in the Kehra ${plan} plan.`;
+      }
+    }
+
     // Clear a field's error as soon as the visitor fixes it.
     form.addEventListener("input", (event) => {
       if (event.target.getAttribute("aria-invalid") === "true" && event.target.value.trim()) {

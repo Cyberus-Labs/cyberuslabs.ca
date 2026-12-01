@@ -28,6 +28,16 @@
   font-size: clamp(1rem, 1.5vw, 1.12rem);
 }
 
+.pricing-currency {
+  display: inline-block;
+  margin: 18px 0 0;
+  border: 1px solid var(--line);
+  padding: 6px 14px;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
 /* ---------- Plan cards ---------- */
 .pricing-grid {
   display: grid;

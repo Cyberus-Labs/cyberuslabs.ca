@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kehra pricing: Free, Pro and Enterprise plans for QA teams of every size.">
+  <title>Kehra Pricing | Cyberus Labs</title>
+  <link rel="icon" href="../../assets/logo/cyberuslabs_logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Audiowide&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../coming-soon.css">
+  <link rel="stylesheet" href="pricing.css">
+</head>
+<body>
+  <div class="coming-soon-shell">
+    <header class="coming-soon-header" data-header>
+      <nav class="global-nav" aria-label="Main navigation">
+        <a class="coming-soon-brand" href="/" aria-label="Cyberus Labs home">
+          <img src="../../assets/logo/cyberuslabs_logo.svg" alt="" aria-hidden="true">
+          <span>Cyberus Labs</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="global-nav-links" id="site-navigation" data-nav-links>
+          <a href="/">Home</a>
+          <a href="/kehra/">Kehra</a>
+          <a href="/kehra/pricing/" aria-current="page">Pricing</a>
+          <a href="/team/">The Team</a>
+          <a class="header-contact" href="mailto:contact@cyberuslabs.ca">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="home-main pricing-main">
+      <section class="pricing-intro" aria-labelledby="pricing-title">
+        <p class="section-eyebrow">Kehra pricing</p>
+        <h1 id="pricing-title">Pick the plan that fits your team</h1>
+        <p class="pricing-lead">Start free with up to three seats, then move to Pro or Enterprise when your team needs cloud storage and AI features.</p>
+        <p class="pricing-currency">All prices in US dollars (USD).</p>
+      </section>
+
+      <div class="pricing-grid">
+        <!-- Free -->
+        <article class="plan" aria-labelledby="plan-free">
+          <header class="plan-head">
+            <h2 id="plan-free">Free</h2>
+            <p class="plan-price"><span class="plan-amount">$0</span> <span class="plan-unit">per seat<br>per month</span></p>
+            <p class="plan-bundle">Up to 3 free seats</p>
+          </header>
+          <ul class="plan-features">
+            <li class="is-yes">Max 3 free seats</li>
+            <li class="is-yes">1 project</li>
+            <li class="is-yes" aria-describedby="free-storage-note"><span>Local data storage<span class="note-mark" aria-hidden="true">*</span></span></li>
+            <li class="is-no">No AI usage</li>
+            <li class="is-no">No Jira connectivity</li>
+          </ul>
+          <a class="home-button plan-cta" href="../contact/?plan=Free">Email us</a>
+        </article>
+
+        <!-- Pro -->
+        <article class="plan plan-featured" aria-labelledby="plan-pro">
+          <header class="plan-head">
+            <h2 id="plan-pro">Pro</h2>
+            <p class="plan-price"><span class="plan-amount">$14</span> <span class="plan-unit">per seat<br>per month</span></p>
+            <p class="plan-bundle">Sold in bundles of 10 seats</p>
+            <p class="plan-bundle-total">$140 per month per bundle</p>
+          </header>
+          <ul class="plan-features">
+            <li class="is-yes">Bundles of 10 seats</li>
+            <li class="is-yes">5 projects</li>
+            <li class="is-yes">Secure AWS data storage</li>
+            <li class="is-yes">Some AI features</li>
+            <li class="is-yes">Jira connectivity</li>
+          </ul>
+          <a class="home-button home-button-primary plan-cta" href="../contact/?plan=Pro">Email us</a>
+        </article>
+
+        <!-- Enterprise -->
+        <article class="plan" aria-labelledby="plan-enterprise">
+          <header class="plan-head">
+            <h2 id="plan-enterprise">Enterprise</h2>
+            <p class="plan-price"><span class="plan-amount">$12</span> <span class="plan-unit">per seat<br>per month</span></p>
+            <p class="plan-bundle">Sold in bundles of 50 seats</p>
+            <p class="plan-bundle-total">$600 per month per bundle</p>
+          </header>
+          <ul class="plan-features">
+            <li class="is-yes">Bundles of 50 seats</li>
+            <li class="is-yes">Unlimited projects</li>
+            <li class="is-yes">Secure AWS data storage</li>
+            <li class="is-yes">All AI features</li>
+            <li class="is-yes">Jira connectivity</li>
+          </ul>
+          <a class="home-button plan-cta" href="../contact/?plan=Enterprise">Email us</a>
+        </article>
+      </div>
+
+      <p class="pricing-note" id="free-storage-note"><span aria-hidden="true">* </span>All captured video, screenshots and data stay on the local machine.</p>
+
+      <p class="pricing-footnote">Questions about seats or larger teams? <a href="../contact/?plan=Enterprise">Email us</a> and we'll help you choose.</p>
+    </main>
+
+    <footer class="coming-soon-footer">
+      <p>&copy; <span data-year></span> Cyberus Labs</p>
+    </footer>
+  </div>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

@@ -65,6 +65,58 @@
   box-shadow: 0 30px 90px rgba(10, 102, 255, 0.22);
 }
 
+/* ---------- Hover: grow first, then tint blue ---------- */
+.plan {
+  position: relative;
+  isolation: isolate;
+  /* Leaving: colour fades first, then the card shrinks back */
+  transition:
+    transform 240ms ease 140ms,
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+/* Blue tinge layer, faded in on hover (gradients can't be transitioned directly) */
+.plan::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  background: linear-gradient(160deg, rgba(10, 102, 255, 0.28), rgba(10, 102, 255, 0.06) 70%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+@media (hover: hover) {
+  .plan:hover,
+  .plan:focus-within {
+    z-index: 1;
+    border-color: rgba(90, 156, 255, 0.85);
+    box-shadow: 0 34px 100px rgba(10, 102, 255, 0.32);
+    transform: scale(1.04);
+    /* Entering: grow right away, then the colour follows */
+    transition:
+      transform 240ms ease,
+      border-color 300ms ease 180ms,
+      box-shadow 300ms ease 180ms;
+  }
+
+  .plan:hover::before,
+  .plan:focus-within::before {
+    opacity: 1;
+    transition: opacity 300ms ease 180ms;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan,
+  .plan:hover,
+  .plan:focus-within {
+    transform: none;
+  }
+}
+
 .plan-head {
   padding-bottom: 24px;
   border-bottom: 1px solid var(--line);

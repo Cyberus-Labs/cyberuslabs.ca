@@ -1,3 +1,8 @@
+/* Audiowide has a single weight; stop browsers faking bold versions of it. */
+html {
+  font-synthesis-weight: none;
+}
+
 .error-main {
   width: min(100% - 48px, var(--max-width));
   margin: 0 auto;
@@ -8,7 +13,7 @@
 .error-main h1 {
   margin: 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 9rem;
   font-weight: 900;
   letter-spacing: 0;
@@ -19,7 +24,7 @@
 .error-main h2 {
   margin: 24px 0 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 2rem;
   line-height: 1.25;
 }

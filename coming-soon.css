@@ -1,3 +1,8 @@
+/* Audiowide has a single weight; stop browsers faking bold versions of it. */
+html {
+  font-synthesis-weight: none;
+}
+
 :root {
   --bg: #0d0f13;
   --surface: #1a1d22;
@@ -126,7 +131,7 @@ img {
   gap: 10px;
   min-height: 86px;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.88rem;
   font-weight: 900;
   letter-spacing: 0.14em;
@@ -265,7 +270,7 @@ img {
 .coming-soon-state {
   margin: 0;
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(0.74rem, 1.3vw, 0.9rem);
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -277,7 +282,7 @@ img {
   max-width: 900px;
   margin: 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(3.6rem, 9vw, 8.5rem);
   font-weight: 900;
   letter-spacing: 0;
@@ -289,7 +294,7 @@ img {
   max-width: 620px;
   margin: 18px 0 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(1.45rem, 3.3vw, 2.45rem);
   font-weight: 800;
   line-height: 1.05;
@@ -406,7 +411,7 @@ img {
 
 .mark-callout h2 {
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(0.74rem, 1.1vw, 0.88rem);
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -497,7 +502,7 @@ img {
   max-width: 980px;
   margin: 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(1.65rem, 3vw, 2.8rem);
   font-weight: 900;
   line-height: 1.08;
@@ -541,7 +546,7 @@ img {
 .home-pillars-grid span,
 .home-about-stats span {
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.82rem;
   font-weight: 900;
   letter-spacing: 0.18em;
@@ -550,7 +555,7 @@ img {
 .home-pillars-grid h3 {
   margin: 48px 0 14px;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(1.6rem, 3vw, 2.5rem);
   line-height: 1.04;
   text-transform: uppercase;
@@ -603,7 +608,7 @@ img {
   place-items: center;
   border: 1px solid rgba(10, 102, 255, 0.38);
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.86rem;
   font-weight: 900;
   background: rgba(10, 102, 255, 0.1);
@@ -612,7 +617,7 @@ img {
 .home-capability-grid h3 {
   margin: 0 0 12px;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 1rem;
   line-height: 1.25;
   text-transform: uppercase;
@@ -670,7 +675,7 @@ img {
   align-items: center;
   gap: 8px;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: 0.78rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -693,7 +698,7 @@ img {
 .founder-role {
   margin: 0;
   color: var(--accent-soft);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(0.74rem, 1.3vw, 0.9rem);
   font-weight: 900;
   letter-spacing: 0.16em;
@@ -710,7 +715,7 @@ img {
 .team-hero h1 {
   margin: 12px 0 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-weight: 900;
   line-height: 1.02;
   text-transform: uppercase;
@@ -791,7 +796,7 @@ img {
   position: relative;
   z-index: 1;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(2.6rem, 6vw, 4.6rem);
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -818,7 +823,7 @@ img {
 .founder-content h2 {
   margin: -4px 0 0;
   color: var(--white);
-  font-family: Orbitron, Inter, sans-serif;
+  font-family: Audiowide, Inter, sans-serif;
   font-size: clamp(1.5rem, 3vw, 2.35rem);
   line-height: 1.05;
   text-transform: uppercase;

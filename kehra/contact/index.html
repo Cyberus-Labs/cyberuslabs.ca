@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Cyberus Labs about Kehra, the end-to-end QA tool.">
+  <title>Email Us About Kehra | Cyberus Labs</title>
+  <link rel="icon" href="../../assets/logo/cyberuslabs_logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Audiowide&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../coming-soon.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <div class="coming-soon-shell">
+    <header class="coming-soon-header" data-header>
+      <nav class="global-nav" aria-label="Main navigation">
+        <a class="coming-soon-brand" href="/" aria-label="Cyberus Labs home">
+          <img src="../../assets/logo/cyberuslabs_logo.svg" alt="" aria-hidden="true">
+          <span>Cyberus Labs</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="global-nav-links" id="site-navigation" data-nav-links>
+          <a href="/">Home</a>
+          <a href="/kehra/" aria-current="page">Kehra</a>
+          <a href="/kehra/pricing/">Pricing</a>
+          <a href="/team/">The Team</a>
+          <a class="header-contact" href="mailto:contact@cyberuslabs.ca">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="home-main contact-main">
+      <div class="contact-layout">
+        <section class="contact-intro" aria-labelledby="contact-title">
+          <a class="contact-back" href="/kehra/">&larr; Back to Kehra</a>
+          <p class="section-eyebrow">Kehra</p>
+          <h1 id="contact-title">Email us</h1>
+          <p class="contact-lead">Tell us a little about your team and what you're testing. We'll get back to you by email, usually within two business days.</p>
+          <p class="contact-direct">Prefer your own email app? Write to <a href="mailto:contact@cyberuslabs.ca">contact@cyberuslabs.ca</a>.</p>
+        </section>
+
+        <form class="contact-form" data-contact-form novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+            <div class="field">
+              <label for="email">Work email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="company">Studio or company</label>
+              <input id="company" name="company" type="text" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="role">Your role</label>
+              <input id="role" name="role" type="text" autocomplete="organization-title" placeholder="e.g. QA lead">
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="team-size">QA team size</label>
+              <select id="team-size" name="team_size">
+                <option value="">Choose one</option>
+                <option>Just me</option>
+                <option>2 to 5</option>
+                <option>6 to 20</option>
+                <option>21 to 50</option>
+                <option>More than 50</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="reason">What's this about?</label>
+              <select id="reason" name="reason">
+                <option>Joining the beta</option>
+                <option>Pricing and seats</option>
+                <option>A demo</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>Platforms you test on</legend>
+            <div class="check-row">
+              <label class="check"><input type="checkbox" name="platforms" value="PC"> PC</label>
+              <label class="check"><input type="checkbox" name="platforms" value="Console"> Console</label>
+              <label class="check"><input type="checkbox" name="platforms" value="Mobile"> Mobile</label>
+              <label class="check"><input type="checkbox" name="platforms" value="VR"> VR</label>
+              <label class="check"><input type="checkbox" name="platforms" value="Web or apps"> Web or apps</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="6" required placeholder="What are you working on, and how do you handle bugs today?"></textarea>
+            <p class="field-error" data-error-for="message"></p>
+          </div>
+
+          <!-- Spam trap: hidden from people, often filled in by bots -->
+          <div class="trap" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-actions">
+            <button class="home-button home-button-primary" type="submit" data-submit>Send message</button>
+            <p class="form-note"><span class="req" aria-hidden="true">*</span> Required</p>
+          </div>
+
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="coming-soon-footer">
+      <p>&copy; <span data-year></span> Cyberus Labs</p>
+    </footer>
+  </div>
+
+  <script src="../../script.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

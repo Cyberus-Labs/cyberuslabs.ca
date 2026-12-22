@@ -1,0 +1,279 @@
+/* Kehra "Email us" intake form. Builds on ../../coming-soon.css tokens. */
+
+.contact-main {
+  padding-bottom: clamp(56px, 8vw, 100px);
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(32px, 6vw, 80px);
+  align-items: start;
+}
+
+.contact-intro {
+  position: sticky;
+  top: 110px;
+}
+
+.contact-back {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-back:hover,
+.contact-back:focus-visible {
+  color: var(--white);
+}
+
+.contact-intro h1 {
+  margin: 10px 0 0;
+  color: var(--white);
+  font-family: Audiowide, Inter, sans-serif;
+  font-size: clamp(2.4rem, 5.4vw, 4.2rem);
+  font-weight: 900;
+  line-height: 0.98;
+  text-transform: uppercase;
+}
+
+.contact-lead {
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+}
+
+.contact-direct {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.contact-direct a {
+  color: var(--accent-soft);
+}
+
+/* ---------- Form ---------- */
+.contact-form {
+  display: grid;
+  gap: 22px;
+  border: 1px solid var(--line);
+  padding: clamp(22px, 4vw, 44px);
+  background:
+    linear-gradient(135deg, rgba(10, 102, 255, 0.1), transparent 60%),
+    rgba(26, 29, 34, 0.75);
+  box-shadow: 0 30px 90px rgba(10, 102, 255, 0.14);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.field label,
+.field legend {
+  padding: 0;
+  color: var(--text);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.field legend {
+  margin-bottom: 10px;
+}
+
+.req {
+  color: var(--accent-soft);
+}
+
+.field input:not([type="checkbox"]),
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid rgba(229, 231, 235, 0.18);
+  border-radius: 0;
+  padding: 12px 14px;
+  color: var(--white);
+  background: rgba(13, 15, 19, 0.85);
+  font: inherit;
+  font-size: 16px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.field textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.field select {
+  appearance: none;
+  padding-right: 42px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted) 50%),
+    linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 21px, calc(100% - 15px) 21px;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+
+.field select option {
+  color: var(--white);
+  background: var(--surface);
+}
+
+.field input:not([type="checkbox"])::placeholder,
+.field textarea::placeholder {
+  color: rgba(166, 173, 184, 0.6);
+}
+
+.field input:not([type="checkbox"]):focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--accent-soft);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(10, 102, 255, 0.3);
+}
+
+.field [aria-invalid="true"] {
+  border-color: #ff6b6b;
+}
+
+.field-error {
+  min-height: 0;
+  margin: 0;
+  color: #ff8a8a;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.field-error:empty {
+  display: none;
+}
+
+.check-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.field .check {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(229, 231, 235, 0.18);
+  padding: 8px 16px;
+  background: rgba(13, 15, 19, 0.85);
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.field .check:has(input:checked) {
+  border-color: var(--accent-soft);
+  background: rgba(10, 102, 255, 0.18);
+  color: var(--white);
+}
+
+.field .check input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.form-actions .home-button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.form-actions .home-button[disabled] {
+  cursor: progress;
+  opacity: 0.6;
+}
+
+.form-note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.form-status {
+  margin: 0;
+  font-weight: 600;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status.is-success {
+  border: 1px solid rgba(74, 222, 128, 0.4);
+  padding: 14px 16px;
+  background: rgba(74, 222, 128, 0.08);
+  color: #b7f5cb;
+}
+
+.form-status.is-error {
+  border: 1px solid rgba(255, 107, 107, 0.45);
+  padding: 14px 16px;
+  background: rgba(255, 107, 107, 0.08);
+  color: #ffc2c2;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-intro {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .field input:not([type="checkbox"]),
+  .field select,
+  .field textarea {
+    transition: none;
+  }
+}
